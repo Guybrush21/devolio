@@ -79,7 +79,26 @@ export const skills = [
 
 export const jobs = [
   {
-    company: "Freelance",
+    company: "Immersiva S.p.A.",
+    role: "Senior Full Stack Developer & Tech Lead",
+    period: "09/2026 - Oggi",
+    summary:
+      "Progetto e integro nel prodotto un integrazione LLM con tool dedicati, RAG e guardrail. Mi prendo in carico il coordinamento tecnico e gestionale per completare progetto di migrazione da prodotto legacy a moderno.",
+    stack: [
+      ".NET",
+      "SQLServer",
+      "Azure",
+      "Microsoft Agent Framework",
+      "LLM",
+      "RAG",
+    ],
+    highlights: [
+      "Progettazione e integrazione LLM con tool e RAG",
+      "Coordinamento per migrazione piattaforma grande cliente locale",
+    ],
+  },
+  {
+    company: "Libero professionista",
     role: "Senior Full Stack Developer & Solution Architect",
     period: "01/2026 - Oggi",
     summary:
